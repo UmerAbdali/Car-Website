@@ -1,0 +1,240 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+/* navbar section */
+.Start{
+    display: flex;
+    background-color: rgba(0, 0, 0, 0.975);
+    justify-content: space-between;
+    padding: 0 100px;
+    
+    
+}
+.logo>img{  
+    align-items: center;
+    width: 200px;
+    position: relative;
+   
+}
+
+.navlinks>ul{
+    display: flex;
+    height: 100%;
+    align-items: center;
+    gap: 20px;
+}
+.navlinks>ul>li{
+    list-style: none;
+    text-decoration: none;
+}
+.navlinks>ul>li>a{
+    color: rgb(255, 254, 254);
+    text-decoration: none;
+}
+.navlinks>ul>li>a:hover{
+    background-color: rgb(3, 82, 219);
+    padding: 6px;
+    border-radius: 6px;
+    box-shadow: 0 2px 12px rgba(255, 255, 255, 0.5) ;
+}
+
+/* About Company */
+.head{
+    display: flex;
+    width: 100%;
+}
+.header{
+    padding: 20px;
+}
+
+.images-2{
+    width:  100% ;
+    padding: 20px;
+       position: relative;
+    animation-name: animate1;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-duration: 9s;
+    animation-timing-function: ease-in-out;
+   
+}
+
+@keyframes animate1{
+    0%{
+        left: 0;
+       
+    }
+    15%{
+        left: 300px;
+        top: 0;
+    }
+    25%{
+        left: 300px;
+      
+    }
+    50%{
+        left: 300px;
+       
+    }
+    80%{
+        left: 0;
+   
+    }
+    100%{
+        left: 0;
+    }
+
+}
+ 
+
+
+.para1{
+    width: 100%;
+    padding: 20px;
+}
+
+.image2{
+    width:100px
+
+}
+.image2>img{
+ width: 50%  ;
+ padding: 20px 20px;
+}
+.btn{
+   padding: 10px;
+}
+.primarybtn1{
+    background-color: rgb(255, 2, 2);
+    color: rgb(255, 255, 255);
+    border-radius: 5px;
+    box-shadow: 0 2px 12px rgba(31, 33, 73, 0.3);
+    padding: 12px;
+}
+.secondarybtn{
+    background-color:  rgb(0, 0, 0);
+    color: rgb(252, 251, 251);
+    border-radius: 5px;
+    box-shadow: 0 2px 12px rgba(192, 179, 179, 0.3);
+    padding: 12px;
+}
+
+/* card section */
+.cardsection{
+    padding: 40px 100px;
+}
+
+.cardcontent{
+    text-align: center;
+}
+
+.cardparent{
+    gap: 20px;
+    margin: 40px;
+    display: flex;
+}
+.card{
+    flex-grow: 1;
+    border: 1px solid rgb(255, 255, 255);
+    padding: 12px;
+    box-shadow: 2px 2px 12px 2px rgba(0, 0, 0, 0.5) ;
+}
+
+.card>img{
+    width: 100%;
+}
+
+.button{
+    background-color: red;
+   border: none;
+    color: white;
+    box-shadow:2px 2px 12px 2px rgba(0, 0, 0, 0.5) ;
+    padding: 12px;
+    cursor: pointer;
+}
+
+/* Card Section end */
+
+/* Contact section */
+
+.contactdetail{
+  text-align: center;  
+}
+
+.contactparent{
+    display: flex;
+    padding: 0 100px;
+    gap: 20px;
+    width: 30%;
+   transform: translate(380px);
+}
+
+.contactinfo{
+    flex-grow: 1;
+    background-color: rgb(3, 82, 219);
+    padding: 28px ;
+    border-radius: 10px;
+    margin: 20px;
+    /* width: 30%; */
+}
+.contactform{
+     flex-grow: 1;
+    background-color: rgb(81, 83, 87);
+    padding: 28px ;
+    border-radius: 10px;
+    margin: 20px;
+    
+}
+
+.contactform>form{
+    display: flex;
+    flex-direction: column;
+    margin-top: 10px;
+    gap: 20px;
+    
+}
+.contactform>form>input{
+    padding: 12px;
+    border: none;
+}
+
+
+
+.contactdata{
+    text-align: center;
+    margin-bottom: 20px;
+   
+}
+
+.msg{
+    background-color: rgb(0, 0, 0);
+    border: none;
+    color: white;
+    box-shadow:2px 2px 12px 2px rgba(0, 0, 0, 0.5) ;
+    padding: 12px;
+    cursor: pointer;
+    border-radius: 6px;
+}
+ .footer{
+    background-color: rgb(154, 152, 152);
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-between;
+    padding: 16px;
+    align-items: center;
+ }
+
+ .footer-1{ 
+    color: white;
+ }
+
+ .footer-2>i{
+    color: white;
+ }
+
+
+
+
